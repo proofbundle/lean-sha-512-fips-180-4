@@ -1,0 +1,94 @@
+{
+ "generator": "tools/gen_sha2_kats.py",
+ "algorithm": "SHA512",
+ "sources": {
+  "shabytetestvectors.zip": "929ef80b7b3418aca026643f6f248815913b60e01741a44bba9e118067f4c9b8",
+  "shabytetestvectors/SHA512ShortMsg.rsp": "e53a36c03609e5a3e3cc4b6e117a499db7864c23ec825c6cec99503a45f40764",
+  "rfc6234.txt": "8f39f02a57bfd1da15634706724a585766e6223f77ecdaf243cad16cd3a1aa1b",
+  "NIST.FIPS.180-4.pdf": "0455b406d89648d20cbde375561e19c245b9815e894164c2670772e3d54deb82"
+ },
+ "kats": [
+  {
+   "name": "cavp_len0",
+   "source": "shabytetestvectors/SHA512ShortMsg.rsp",
+   "line": 8,
+   "bits": 0,
+   "msg_hex": "",
+   "md_hex": "cf83e1357eefb8bdf1542850d66d8007d620e4050b5715dc83f4a921d36ce9ce47d0d13c5d85f2b0ff8318d2877eec2f63b931bd47417a81a538327af927da3e"
+  },
+  {
+   "name": "cavp_len888",
+   "source": "shabytetestvectors/SHA512ShortMsg.rsp",
+   "line": 452,
+   "bits": 888,
+   "msg_hex": "324533e685f1852e358eea8ea8b81c288b3f3beb1f2bc2b8d3fdbac318382e3d7120de30c9c237aa0a34831deb1e5e060a7969cd3a9742ec1e64b354f7eb290cba1c681c66cc7ea994fdf5614f604d1a2718aab581c1c94931b1387e4b7dc73635bf3a7301174075fa70a9227d85d3",
+   "md_hex": "3b26c5170729d0814153becb95f1b65cd42f9a6d0649d914e4f69d938b5e9dc041cd0f5c8da0b484d7c7bc7b1bdefb08fe8b1bfedc81109345bc9e9a399feedf"
+  },
+  {
+   "name": "cavp_len896",
+   "source": "shabytetestvectors/SHA512ShortMsg.rsp",
+   "line": 456,
+   "bits": 896,
+   "msg_hex": "518985977ee21d2bf622a20567124fcbf11c72df805365835ab3c041f4a9cd8a0ad63c9dee1018aa21a9fa3720f47dc48006f1aa3dba544950f87e627f369bc2793ede21223274492cceb77be7eea50e5a509059929a16d33a9f54796cde5770c74bd3ecc25318503f1a41976407aff2",
+   "md_hex": "c00926a374cde55b8fbd77f50da1363da19744d3f464e07ce31794c5a61b6f9c85689fa1cfe136553527fd876be91673c2cac2dd157b2defea360851b6d92cf4"
+  },
+  {
+   "name": "cavp_len1016",
+   "source": "shabytetestvectors/SHA512ShortMsg.rsp",
+   "line": 516,
+   "bits": 1016,
+   "msg_hex": "c13e6ca3abb893aa5f82c4a8ef754460628af6b75af02168f45b72f8f09e45ed127c203bc7bb80ff0c7bd96f8cc6d8110868eb2cfc01037d8058992a6cf2effcbfe498c842e53a2e68a793867968ba18efc4a78b21cdf6a11e5de821dcabab14921ddb33625d48a13baffad6fe8272dbdf4433bd0f7b813c981269c388f001",
+   "md_hex": "6e56f77f6883d0bd4face8b8d557f144661989f66d51b1fe4b8fc7124d66d9d20218616fea1bcf86c08d63bf8f2f21845a3e519083b937e70aa7c358310b5a7c"
+  },
+  {
+   "name": "cavp_len1024",
+   "source": "shabytetestvectors/SHA512ShortMsg.rsp",
+   "line": 520,
+   "bits": 1024,
+   "msg_hex": "fd2203e467574e834ab07c9097ae164532f24be1eb5d88f1af7748ceff0d2c67a21f4e4097f9d3bb4e9fbf97186e0db6db0100230a52b453d421f8ab9c9a6043aa3295ea20d2f06a2f37470d8a99075f1b8a8336f6228cf08b5942fc1fb4299c7d2480e8e82bce175540bdfad7752bc95b577f229515394f3ae5cec870a4b2f8",
+   "md_hex": "a21b1077d52b27ac545af63b32746c6e3c51cb0cb9f281eb9f3580a6d4996d5c9917d2a6e484627a9d5a06fa1b25327a9d710e027387fc3e07d7c4d14c6086cc"
+  },
+  {
+   "name": "rfc6234_test1_test1",
+   "source": "rfc6234.txt",
+   "line": 5507,
+   "repeat": 1,
+   "msg_ascii": "abc",
+   "msg_hex": "616263",
+   "md_hex": "ddaf35a193617abacc417349ae20413112e6fa4e89a97ea20a9eeee64b55d39a2192992a274fc1a836ba3c23a3feebbd454d4423643ce80e2a9ac94fa54ca49f"
+  },
+  {
+   "name": "rfc6234_test2_test2_2",
+   "source": "rfc6234.txt",
+   "line": 5507,
+   "repeat": 1,
+   "msg_ascii": "abcdefghbcdefghicdefghijdefghijkefghijklfghijklmghijklmnhijklmnoijklmnopjklmnopqklmnopqrlmnopqrsmnopqrstnopqrstu",
+   "msg_hex": "61626364656667686263646566676869636465666768696a6465666768696a6b65666768696a6b6c666768696a6b6c6d6768696a6b6c6d6e68696a6b6c6d6e6f696a6b6c6d6e6f706a6b6c6d6e6f70716b6c6d6e6f7071726c6d6e6f707172736d6e6f70717273746e6f707172737475",
+   "md_hex": "8e959b75dae313da8cf4f72814fc143f8f7779c6eb9f7fa17299aeadb6889018501d289e4900f7e4331b99dec4b5433ac7d329eeb6dd26545e96e55b874be909"
+  },
+  {
+   "name": "rfc6234_test3_test3",
+   "source": "rfc6234.txt",
+   "line": 5507,
+   "repeat": 1000000,
+   "msg_ascii": "a",
+   "msg_hex": "61",
+   "md_hex": "e718483d0ce769644e2e42c7bc15b4638e1f98b13b2044285632a803afa973ebde0ff244877ea60a4cb0432ce577c31beb009c5c2c49aa2e4eadb217ad8cc09b"
+  }
+ ],
+ "constants_check": {
+  "K_run_found_in_fips_text": true,
+  "K_count": 80,
+  "H_each_found": [
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true,
+   true
+  ],
+  "method": "pdftotext -layout; exact contiguous run match for K; substring match for each H word"
+ }
+}

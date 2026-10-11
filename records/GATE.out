@@ -1,0 +1,44 @@
+pbaudit gate 2026-10-11T22:59:41.303Z repo=<repository root> toolchain=leanprover/lean4:v4.34.0 grep=/usr/bin/grep (grep (GNU grep) 3.11)
+== banned tokens: grep -rnE TOKEN lean/  (comments and strings count) ==
+\baxiom\b              0
+\badmit\b              0
+\bsorry\b              0
+\bsorryAx\b            0
+import Mathlib         0
+\bnative_decide\b      0
+\bByteArray\b          0
+\bpropext\b            0
+\bfunext\b             0
+\bfunctional_extensionality\b 0
+\bClassical\b          0
+Quot\.sound            0
+\bomega\b              0
+\bsimp\b               0
+\blinarith\b           0
+\bring\b               0
+== per-file timing: leanrun.sh /usr/bin/time -f "%e s  FILE" lake env lean FILE  (limit 20.0 s; time taken inside the estate lock) ==
+0.48 s  lean/SHA512.lean
+    (user 0.55 s, sys 0.07 s, maxrss 512752 KB)
+0.31 s  lean/SHA512Arith.lean
+    (user 0.43 s, sys 0.09 s, maxrss 504928 KB)
+0.23 s  lean/SHA512Audit.lean
+    (user 0.16 s, sys 0.08 s, maxrss 486184 KB)
+10.61 s  lean/SHA512Hostile.lean
+    (user 6.91 s, sys 3.77 s, maxrss 3179188 KB)
+5.21 s  lean/SHA512HostilePad.lean
+    (user 3.59 s, sys 1.52 s, maxrss 1982944 KB)
+11.6 s  lean/SHA512HostilePad112.lean
+    (user 7.32 s, sys 4.27 s, maxrss 3562932 KB)
+12.17 s  lean/SHA512HostilePad128.lean
+    (user 7.32 s, sys 4.44 s, maxrss 3541448 KB)
+15.52 s  lean/SHA512KAT.lean
+    (user 10.67 s, sys 5.03 s, maxrss 4639812 KB)
+6.12 s  lean/SHA512TablesA.lean
+    (user 6.04 s, sys 0.08 s, maxrss 498660 KB)
+6.12 s  lean/SHA512TablesX.lean
+    (user 6.03 s, sys 0.08 s, maxrss 498304 KB)
+0.52 s  lean/SHA512Theorems.lean
+    (user 0.61 s, sys 0.08 s, maxrss 515208 KB)
+== secret-material scan: grep -rnE <5 patterns: PEM private key, pkcs8 hex field, gho_, sk-, AKIA> . ==
+no secret material in tree
+GATE: PASS  build_ok=True banned_tokens_nonzero=False file_over_20.0s=False elaboration_failure=False secret_material=False

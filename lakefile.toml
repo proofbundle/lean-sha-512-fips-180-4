@@ -1,0 +1,15 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+name = "algo-sha-512"
+version = "0.1.0"
+defaultTargets = ["SHA512"]
+
+[[lean_lib]]
+name = "SHA512"
+srcDir = "lean"
+roots = ["SHA512"]
+globs = ["SHA512TablesX", "SHA512TablesA", "SHA512", "SHA512Arith", "SHA512KAT", "SHA512Hostile", "SHA512HostilePad", "SHA512HostilePad112", "SHA512HostilePad128", "SHA512Theorems", "SHA512Audit"]
+
+[[lean_exe]]
+name = "sha512-cli"
+srcDir = "lean"
+root = "SHA512Main"
