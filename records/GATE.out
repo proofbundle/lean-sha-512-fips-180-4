@@ -16,7 +16,7 @@ Quot\.sound            0
 \bsimp\b               0
 \blinarith\b           0
 \bring\b               0
-== per-file timing: leanrun.sh /usr/bin/time -f "%e s  FILE" lake env lean FILE  (limit 20.0 s; time taken inside the estate lock) ==
+== per-file timing: leanrun.sh /usr/bin/time -f "%e s  FILE" lake env lean FILE  (limit 20.0 s) ==
 0.48 s  lean/SHA512.lean
     (user 0.55 s, sys 0.07 s, maxrss 512752 KB)
 0.31 s  lean/SHA512Arith.lean

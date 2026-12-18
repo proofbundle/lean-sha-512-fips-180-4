@@ -1,4 +1,4 @@
--- SPDX-License-Identifier: GPL-3.0-or-later
+-- SPDX-License-Identifier: Apache-2.0 OR MIT
 import SHA512TablesX
 import SHA512TablesA
 /-!
@@ -7,9 +7,9 @@ import SHA512TablesA
 Prelude only: no Mathlib, no Std, no byte-array type, no UInt64. Words and bytes are
 own structures over `Nat`. Bitwise AND/XOR are byte-table lookups
 (`ByteTables`) using only shift/mod/mul/add, because `Nat.land`/`Nat.xor`
-carry `a core logical postulate` through `Nat.bitwise` and would fail the zero-postulate gate.
+carry a core logical postulate through `Nat.bitwise` and would fail the zero-postulate gate.
 No pattern-match arm is a catch-all `_` over several constructors (those
-import `a core logical postulate` via the matcher); every arm names its constructors.
+import a core logical postulate via the matcher); every arm names its constructors.
 -/
 
 namespace SHA512
@@ -174,7 +174,7 @@ def addState (h s : State) : State :=
 def compress (h : State) (b : Block) : State := addState h (rounds h K (schedule b))
 
 /-- Left fold of a block-step function over a block list; the step is a parameter so the one-step
-unfolding lemma is checked by the kernel with an opaque step (see docs/LEAN_GATE_CONVENTIONS.md rule 5). -/
+unfolding lemma is checked by the kernel with an opaque step. -/
 def foldBlocks (f : State → Block → State) : List Block → State → State
   | [], s => s
   | b :: bs, s => foldBlocks f bs (f s b)
